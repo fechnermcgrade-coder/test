@@ -1,0 +1,48 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE files
+.idea/
+.vscode/
+*.suo
+*.user
+*.swp
+*.tmp
+
+# Logs and runtime files
+*.log
+logs/
+*.pid
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build and cache output
+dist/
+build/
+out/
+.cache/
+.parcel-cache/
+.vite/
+coverage/
+
+# Python cache, in case helper scripts are added later
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local archives and backups
+*.zip
+*.rar
+*.7z
+*.bak

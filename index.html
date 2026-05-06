@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>暖心留言板</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">暖心留言板</a>
+      <div class="nav-links">
+        <a class="nav-link is-active" href="index.html">首页</a>
+        <a class="nav-link" href="publish.html">发布留言</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Message Board</p>
+        <h1>把今天的小确幸留在这里</h1>
+        <p class="hero-text">把轻轻发光的瞬间写下来，让每一条留言都像一张被阳光照到的纸条，被路过的人温柔看见。</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="publish.html">去发布留言</a>
+          <span class="hero-note">今日已有 3 条温暖抵达</span>
+        </div>
+      </div>
+
+      <figure class="hero-art">
+        <img src="assets/message-board-hero.png" alt="暖光下的留言便签与桌面文具插画">
+      </figure>
+    </section>
+
+    <section class="messages" aria-labelledby="message-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Latest Notes</p>
+          <h2 id="message-title">最新留言</h2>
+        </div>
+        <span class="message-count">3 条示例</span>
+      </div>
+
+      <div class="message-grid">
+        <article class="message-card">
+          <div class="message-meta">
+            <span class="avatar">晴</span>
+            <div>
+              <h3>晴天同学</h3>
+              <time datetime="2026-05-06T09:30">2026-05-06 09:30</time>
+            </div>
+          </div>
+          <p>今天把房间整理好了，连阳光都像被擦亮了一点。希望路过这里的人也有好心情。</p>
+        </article>
+
+        <article class="message-card">
+          <div class="message-meta">
+            <span class="avatar avatar-mint">南</span>
+            <div>
+              <h3>南风</h3>
+              <time datetime="2026-05-05T20:18">2026-05-05 20:18</time>
+            </div>
+          </div>
+          <p>刚学会做一个纯前端小页面，虽然简单，但完成的那一刻真的很开心。</p>
+        </article>
+
+        <article class="message-card">
+          <div class="message-meta">
+            <span class="avatar avatar-lilac">糖</span>
+            <div>
+              <h3>糖果盒</h3>
+              <time datetime="2026-05-04T16:42">2026-05-04 16:42</time>
+            </div>
+          </div>
+          <p>愿每一条留言都像一张小纸条，轻轻放下，也被温柔看见。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
